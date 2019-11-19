@@ -2,6 +2,8 @@
 
 ## Notifies you when the battery level of leafee mag is low
 
+The following automation will notify you when the battery level of leafee mag is below 30%.
+
 ```yaml
 - id: sensor_battery_check
   alias: "Check Battery Level of Sensors"
