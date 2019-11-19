@@ -1,6 +1,6 @@
 # For maintenance
 
-## Notifies you when the battery level of leafee mag is low
+## Notifies you when the battery level is low
 
 The following automation will notify you when the battery level of leafee mag is below 30%.
 
