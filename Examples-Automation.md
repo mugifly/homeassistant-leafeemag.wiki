@@ -2,7 +2,7 @@
 
 ## Notifies you when the battery level of leafee mag is low
 
-```
+```yaml
 - id: sensor_battery_check
   alias: "Check Battery Level of Sensors"
   trigger:
