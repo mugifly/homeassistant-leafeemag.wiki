@@ -1,3 +1,4 @@
 Welcome to the homeassistant-leafeemag wiki!
 
-* [Tips](Tips)
+* Examples
+    * [Automation](Examples-Automation) - The examples of automation for common use cases.
