@@ -19,7 +19,7 @@
       value_template: "{{ (state_attr('binary_sensor.dining_window', 'battery_level') | int) < 30 }}"
   action:
   - alias: 'Show a notification'
-    service: persistent_notification
+    service: persistent_notification.create
     data_template:
       title: "Hass.io - Battery level is LOW"
       message: >-
