@@ -21,7 +21,7 @@
   - alias: 'Show a notification'
     service: persistent_notification.create
     data_template:
-      title: "Hass.io - Battery level is LOW"
+      title: "Sensor battery is LOW"
       message: >-
         {% if (state_attr('binary_sensor.dining_door', 'battery_level') | int) < 30 %}
         leafee mag - Door of Dining {% endif %}
