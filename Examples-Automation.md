@@ -1,0 +1,30 @@
+# Examples of Automation
+
+## Notifies you when the battery level of leafee mag is low
+
+```
+- id: sensor_battery_check
+  alias: "Check Battery Level of Sensors"
+  trigger:
+  - at: '10:00:00'
+    platform: time
+  condition:
+    condition: or
+    conditions:
+    # leafee mag - Door of Dining
+    - condition: template
+      value_template: "{{ (state_attr('binary_sensor.dining_door', 'battery_level') | int) < 30 }}"
+    # leafee mag - Window of Dining
+    - condition: template
+      value_template: "{{ (state_attr('binary_sensor.dining_window', 'battery_level') | int) < 30 }}"
+  action:
+  - alias: 'Show a notification'
+    service: persistent_notification
+    data_template:
+      title: "Hass.io - Battery level is LOW"
+      message: >-
+        {% if (state_attr('binary_sensor.dining_door', 'battery_level') | int) < 30 %}
+        leafee mag - Door of Dining {% endif %}
+        {% if (state_attr('binary_sensor.dining_window', 'battery_level') | int) < 30 %}
+        leafee mag - Window of Dining {% endif %}
+```
